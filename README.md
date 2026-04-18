@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Marco
 
-<!--
-**TorukMarco/TorukMarco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building things from scratch · Colombia
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Lo que estoy construyendo
+
+**⚔️ RPG — sin nombre aún**
+Un juego de rol con mecánicas de dominio — la idea es que sentirte imbatible con la espada requiera habilidad real. MVP en progreso con AI-assisted development.
+
+**🔧 App de servicios**
+Plataforma que conecta clientes y prestadores con lógica de confianza, seguridad y verificación. Arquitectura diseñada desde cero.
+
+---
+
+### Tools I use
+`AI-assisted coding` · `OpenCode` · `GitHub` · sistemas complejos en papel antes de tocar código
+
+---
+
+### Sobre mí
+Vivo en el Valle del Cauca, Colombia. Aprendo construyendo — no tengo todo resuelto, pero sí sé por qué tomo cada decisión. Eso me parece suficiente para empezar.
