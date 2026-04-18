@@ -1,3 +1,4 @@
+![banner](banner.svg)
 # Hi, I'm Marco
 
 Building things from scratch · Colombia
